@@ -52,14 +52,14 @@ Production-ready backend services packaged for containerized deployment:
     </tr>
     <tr>
       <td><b>🩺 AI Healthcare Diagnosis Backend</b></td>
-      <td>3-stage deep learning inference backend (U-Net lesion segmentation + ResNet-50 classification) processing 70,000+ CT scans with sub-2s response latency. 15+ authenticated endpoints backed by Firestore NoSQL.</td>
+      <td>Backend for a three-stage AI pipeline using U-Net segmentation and ResNet-50 classification, with a 70,000+ medical-image dataset and 15+ authenticated REST endpoints backed by Firebase Firestore.</td>
       <td><code>FastAPI</code> <code>PyTorch</code> <code>Docker</code> <code>Firebase Firestore</code></td>
       <td><a href="./LiverCancerDetectionSystem"><b>View Project ➔</b></a></td>
     </tr>
     <tr>
       <td><b>📖 Discord Cloud Daemon Service</b></td>
-      <td>Continuous background daemon deployed on AWS EC2 delivering scheduled daily Quran image posts and query responses with 99% uptime.</td>
-      <td><code>Docker Compose</code> <code>systemd</code> <code>GitHub Actions CI</code> <code>Python</code></td>
+      <td>Delivers scheduled daily Quran image posts and query responses, running in Docker as a long-running service.</td>
+      <td><code>Docker Compose</code> <code>systemd</code> <code>Python</code></td>
       <td><a href="./bots/quran_bot"><b>View Project ➔</b></a></td>
     </tr>
   </tbody>
@@ -113,7 +113,7 @@ Visual engines, coordinate-mapping systems, and algorithms:
 
 ```
 Cloud & Orchestration:  Kubernetes, Docker, Docker Compose, AWS EC2, Linux (Rocky Linux 9, RHEL), systemd
-CI/CD & Monitoring:     GitHub Actions, Prometheus, Grafana, Nginx, Bash
+Monitoring:             Prometheus, Grafana, Nginx, Bash
 Backend & APIs:         FastAPI, Flask, RESTful API Design, Pydantic, Requests
 Databases:              SQLite (WAL Mode), Firebase Firestore
 Security & Testing:     AES Encryption, SSH Hardening, Pytest, Unittest
@@ -141,7 +141,7 @@ pip install -r Workout_Tracking/requirements.txt  # Or target project directory
 ## 👨‍💻 Author & Connect
 
 **Mooaz Rafaat**  
-*DevOps Engineer & Backend Developer | IT Intern at e& (Etisalat Egypt)*
+*Entry-Level DevOps Engineer | Backend Developer (Python) | IT Intern at e& (Etisalat Egypt)*
 
 - 💼 **LinkedIn:** [linkedin.com/in/mooazraafat](https://www.linkedin.com/in/mooazraafat/)
 - 🐙 **GitHub Profile:** [@MooazPY](https://github.com/MooazPY)
