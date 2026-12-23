@@ -4,7 +4,7 @@ A collection of the Python projects and exercises I built while learning. Each f
 
 | Folder | What it is | Stack |
 | :--- | :--- | :--- |
-| [`bots/quran_bot`](./bots/quran_bot) | Discord bot that posts a random Mushaf page from a public Quran API once a day, and answers lookup commands. Runs as a systemd service on my EC2 instance. | discord.py, aiohttp, Docker |
+| [`bots/quran_bot`](./bots/quran_bot) | Discord bot that posts a random Mushaf page from a public Quran API once a day, and answers lookup commands. Ran as a systemd service on my EC2 instance. | discord.py, aiohttp, Docker |
 | [`bots/arabic_mod_bot`](./bots/arabic_mod_bot) | The moderation bot, also published on its own at [haris-bot](https://github.com/MooazPY/haris-bot) | discord.py, aiohttp, SQLite |
 | [`Workout_Tracking`](./Workout_Tracking) | Takes a sentence like "ran 3 km and did 20 push-ups" and logs it to a Google Sheet | Nutritionix API, Sheety, requests |
 | [`ISS_Tracker`](./ISS_Tracker) | Checks where the ISS is and emails me when it will pass overhead at night | requests, SMTP |
